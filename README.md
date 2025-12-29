@@ -80,7 +80,7 @@ define('DB_NAME','srms');
 
 * Move the project folder to `C:/xampp/htdocs/`.
 * Open your browser and navigate to:
-`http://localhost/srms/`
+  `http://localhost/srms_modern/`
 
 ---
 
@@ -88,11 +88,11 @@ define('DB_NAME','srms');
 
 | Role | Username / Roll ID | Password |
 | --- | --- | --- |
-| **Admin** | `admin` | `Test@123` |
+| **Admin** | `admin` | `admin` |
 | **Student** | `101` | `101` (Default) |
 
 
-**Instructor:** Saima Yasmeen
+
 
 ---
 
